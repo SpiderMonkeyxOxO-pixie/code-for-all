@@ -25,6 +25,9 @@ const GROUPS = [
 const DATA_FILE = __DIR__ . '/data.php';
 const DATA_GUARD = "<?php http_response_code(404); exit; ?>\n";
 
+// How many past codes to keep.
+const HISTORY_LIMIT = 500;
+
 function read_data(): array
 {
     $empty = ['password' => null, 'secret' => null, 'codes' => [], 'history' => [], 'failed' => []];
